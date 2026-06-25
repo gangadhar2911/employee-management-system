@@ -1,0 +1,46 @@
+{
+  "info": {
+    "name": "Employee Management System",
+    "_postman_id": "employee-management-system",
+    "description": "EMS API Collection",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Health Check",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://127.0.0.1:8000/health",
+          "host": ["127.0.0.1"],
+          "port": "8000",
+          "path": ["health"]
+        }
+      }
+    },
+    {
+      "name": "Get Employees",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://127.0.0.1:8000/employees/",
+          "host": ["127.0.0.1"],
+          "port": "8000",
+          "path": ["employees"]
+        }
+      }
+    },
+    {
+      "name": "Dashboard",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://127.0.0.1:8000/reports/dashboard",
+          "host": ["127.0.0.1"],
+          "port": "8000",
+          "path": ["reports", "dashboard"]
+        }
+      }
+    }
+  ]
+}
